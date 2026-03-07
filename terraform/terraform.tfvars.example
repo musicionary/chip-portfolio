@@ -1,0 +1,21 @@
+# Copy to terraform.tfvars and set your values.
+
+aws_region   = "us-east-1"
+domain_name  = "example.com"
+site_fqdn    = "example.com"        # primary hostname (apex)
+bucket_name  = "example-bucket"   # must be globally unique
+
+# Set to false for apex-only (example.com only, no www)
+include_www  = false
+
+# Optional: use an existing Route53 zone instead of creating one
+# create_route53_zone = false
+# route53_zone_id     = "Z0123456789ABCDEF"
+
+# Optional: override GitHub repo (defaults: musicionary / chip-portfolio)
+# github_org  = "musicionary"
+# github_repo = "chip-portfolio"
+
+tags = {
+  Project = "chip-portfolio"
+}
